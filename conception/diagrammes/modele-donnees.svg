@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B82"/>
+    </marker>
+  </defs>
+  <style>
+    .box{fill:#fff;stroke:#1F3864;stroke-width:1.6}
+    .hd{fill:#1F3864}
+    .ht{fill:#fff;font-size:16px;font-weight:700}
+    .hs{fill:#C9D6EA;font-size:12px}
+    .f{fill:#13233F;font-size:13.5px}
+    .k{fill:#A45700;font-size:13.5px;font-weight:700}
+    .ty{fill:#5B6B82;font-size:12.5px}
+    .tree{stroke:#1F3864;stroke-width:2;fill:none}
+    .ref{stroke:#5B6B82;stroke-width:1.4;stroke-dasharray:6 4;fill:none}
+    .rl{fill:#5B6B82;font-size:12px;font-style:italic}
+  </style>
+  <rect width="1240" height="760" fill="#fff"/>
+  <text x="620" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1F3864">Modèle de données Cloud Firestore (NoSQL)</text>
+
+  <!-- users/{uid} -->
+  <rect class="box" x="450" y="55" width="340" height="205" rx="10"/>
+  <path class="hd" d="M460 55 H780 A10 10 0 0 1 790 65 V95 H450 V65 A10 10 0 0 1 460 55 Z"/>
+  <text class="ht" x="470" y="80">users/{uid}</text>
+  <text class="hs" x="610" y="80">document profil</text>
+  <text class="k" x="470" y="120">{uid}</text><text class="ty" x="640" y="120">= UID Firebase Auth</text>
+  <text class="f" x="470" y="142">fullName</text><text class="ty" x="640" y="142">string</text>
+  <text class="f" x="470" y="164">shopName</text><text class="ty" x="640" y="164">string</text>
+  <text class="f" x="470" y="186">email · phone · zone</text><text class="ty" x="640" y="186">string</text>
+  <text class="f" x="470" y="208">createdAt</text><text class="ty" x="640" y="208">timestamp</text>
+  <text class="rl" x="470" y="240">Racine de toutes les données d'un vendeur</text>
+
+  <!-- arbre -->
+  <path class="tree" d="M620 260 V290 M155 290 H1085 M155 290 V320 M465 290 V320 M775 290 V320 M1085 290 V320"/>
+  <text x="630" y="282" font-size="12.5" font-style="italic" fill="#1F3864">sous-collections</text>
+
+  <!-- categories -->
+  <rect class="box" x="30" y="320" width="250" height="140" rx="10"/>
+  <path class="hd" d="M40 320 H270 A10 10 0 0 1 280 330 V360 H30 V330 A10 10 0 0 1 40 320 Z"/>
+  <text class="ht" x="48" y="346">categories/{id}</text>
+  <text class="k" x="48" y="386">{id}</text><text class="ty" x="170" y="386">auto</text>
+  <text class="f" x="48" y="408">name</text><text class="ty" x="170" y="408">string</text>
+  <text class="f" x="48" y="430">createdAt</text><text class="ty" x="170" y="430">timestamp</text>
+
+  <!-- products -->
+  <rect class="box" x="310" y="320" width="310" height="320" rx="10"/>
+  <path class="hd" d="M320 320 H610 A10 10 0 0 1 620 330 V360 H310 V330 A10 10 0 0 1 320 320 Z"/>
+  <text class="ht" x="328" y="346">products/{id}</text>
+  <text class="k" x="328" y="386">{id}</text><text class="ty" x="490" y="386">auto</text>
+  <text class="f" x="328" y="408">name · nameLower</text><text class="ty" x="490" y="408">string</text>
+  <text class="f" x="328" y="430">category</text><text class="ty" x="490" y="430">string</text>
+  <text class="f" x="328" y="452">unit</text><text class="ty" x="490" y="452">string</text>
+  <text class="f" x="328" y="474">buyPrice</text><text class="ty" x="490" y="474">number (DT)</text>
+  <text class="f" x="328" y="496">sellPrice</text><text class="ty" x="490" y="496">number (DT)</text>
+  <text class="f" x="328" y="518">quantity</text><text class="ty" x="490" y="518">number</text>
+  <text class="f" x="328" y="540">alertThreshold</text><text class="ty" x="490" y="540">number</text>
+  <text class="f" x="328" y="562">barcode</text><text class="ty" x="490" y="562">string (option)</text>
+  <text class="f" x="328" y="584">createdAt · updatedAt</text><text class="ty" x="490" y="584">timestamp</text>
+  <text class="rl" x="328" y="620">quantity ≤ alertThreshold ⇒ alerte</text>
+
+  <!-- sales -->
+  <rect class="box" x="650" y="320" width="270" height="250" rx="10"/>
+  <path class="hd" d="M660 320 H910 A10 10 0 0 1 920 330 V360 H650 V330 A10 10 0 0 1 660 320 Z"/>
+  <text class="ht" x="668" y="346">sales/{id}</text>
+  <text class="k" x="668" y="386">{id}</text><text class="ty" x="800" y="386">auto</text>
+  <text class="f" x="668" y="408">items[ ]</text><text class="ty" x="800" y="408">array (map)</text>
+  <text class="ty" x="684" y="430">productId, productName,</text>
+  <text class="ty" x="684" y="450">quantity, unitPrice, unitCost</text>
+  <text class="f" x="668" y="474">total</text><text class="ty" x="800" y="474">number (DT)</text>
+  <text class="f" x="668" y="496">profit</text><text class="ty" x="800" y="496">number (DT)</text>
+  <text class="f" x="668" y="518">createdAt</text><text class="ty" x="800" y="518">timestamp</text>
+  <text class="f" x="668" y="540">demo</text><text class="ty" x="800" y="540">bool (option)</text>
+
+  <!-- movements -->
+  <rect class="box" x="950" y="320" width="260" height="250" rx="10"/>
+  <path class="hd" d="M960 320 H1200 A10 10 0 0 1 1210 330 V360 H950 V330 A10 10 0 0 1 960 320 Z"/>
+  <text class="ht" x="968" y="346">movements/{id}</text>
+  <text class="k" x="968" y="386">{id}</text><text class="ty" x="1100" y="386">auto</text>
+  <text class="f" x="968" y="408">productId</text><text class="ty" x="1100" y="408">string</text>
+  <text class="f" x="968" y="430">productName</text><text class="ty" x="1100" y="430">string</text>
+  <text class="f" x="968" y="452">type</text><text class="ty" x="1100" y="452">entree|sortie|</text>
+  <text class="ty" x="1100" y="470">vente</text>
+  <text class="f" x="968" y="492">quantity</text><text class="ty" x="1100" y="492">number</text>
+  <text class="f" x="968" y="514">note · saleId?</text><text class="ty" x="1100" y="514">string</text>
+  <text class="f" x="968" y="536">createdAt</text><text class="ty" x="1100" y="536">timestamp</text>
+
+  <!-- références logiques -->
+  <path class="ref" d="M310 430 H295 V430 H280" marker-end="url(#a)"/>
+  <text class="rl" x="200" y="485">category → name</text>
+  <path class="ref" d="M650 420 H620" marker-end="url(#a)"/>
+  <text class="rl" x="640" y="600" transform="rotate(-90 640 600)">items[].productId → products</text>
+  <path class="ref" d="M1080 570 V690 H465 V640" marker-end="url(#a)"/>
+  <text class="rl" x="760" y="710">movements.productId → products</text>
+  <path class="ref" d="M1000 520 H935 V500 H920" marker-end="url(#a)"/>
+  <text class="rl" x="925" y="600">saleId → sales</text>
+
+  <text x="30" y="745" font-size="13" fill="#5B6B82">Références « logiques » (Firestore n'a pas de clés étrangères) : l'intégrité est assurée par les transactions de l'application.</text>
+</svg>

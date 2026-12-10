@@ -1,0 +1,7 @@
+# Fichiers locaux (non publiés)
+.claude/
+_prive/
+tools/__pycache__/
+~$*.docx
+config.bat
+node_modules
