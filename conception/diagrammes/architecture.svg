@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/>
+    </marker>
+  </defs>
+  <style>
+    .lay{fill:#DCE6F2;stroke:#1F3864;stroke-width:1.6}
+    .t{font-size:17px;font-weight:700;fill:#1F3864}
+    .s{font-size:14px;fill:#13233F}
+    .ar{stroke:#1F3864;stroke-width:2;fill:none}
+    .fb{fill:#FFF1DC;stroke:#C26A00;stroke-width:1.6}
+    .ft{font-size:17px;font-weight:700;fill:#A45700}
+  </style>
+  <rect width="1200" height="640" fill="#fff"/>
+
+  <!-- Application mobile -->
+  <rect x="30" y="30" width="640" height="580" rx="16" fill="#F5F8FC" stroke="#1F3864" stroke-width="2"/>
+  <text x="350" y="62" text-anchor="middle" font-size="20" font-weight="700" fill="#1F3864">Application mobile Flutter (Android)</text>
+
+  <rect class="lay" x="60" y="85" width="580" height="105" rx="10"/>
+  <text class="t" x="80" y="112">1. Présentation — lib/screens, lib/widgets</text>
+  <text class="s" x="80" y="137">Écrans Material 3 : connexion, tableau de bord, produits, caisse…</text>
+  <text class="s" x="80" y="159">Barre de navigation à 5 onglets + Navigator (pages de détail)</text>
+  <text class="s" x="80" y="181">Thème clair / sombre, graphique des ventes (fl_chart)</text>
+
+  <rect class="lay" x="60" y="220" width="580" height="105" rx="10"/>
+  <text class="t" x="80" y="247">2. État — StatefulWidget &amp; StreamBuilder</text>
+  <text class="s" x="80" y="272">setState() pour l'état local (panier, formulaires, filtres)</text>
+  <text class="s" x="80" y="294">StreamBuilder : l'écran se met à jour en temps réel</text>
+  <text class="s" x="80" y="316">ValueNotifier global pour le thème (clair / sombre)</text>
+
+  <rect class="lay" x="60" y="355" width="580" height="105" rx="10"/>
+  <text class="t" x="80" y="382">3. Services &amp; modèles — lib/services, lib/models</text>
+  <text class="s" x="80" y="407">AuthService (compte) · FirestoreService (toutes les données)</text>
+  <text class="s" x="80" y="429">Modèles Dart : Product, Sale, StockMovement, UserProfile</text>
+  <text class="s" x="80" y="451">Les écrans n'accèdent jamais directement à Firestore</text>
+
+  <rect class="lay" x="60" y="490" width="580" height="95" rx="10"/>
+  <text class="t" x="80" y="517">4. SDK Firebase (FlutterFire)</text>
+  <text class="s" x="80" y="542">firebase_core · firebase_auth · cloud_firestore</text>
+  <text class="s" x="80" y="564">Session persistée, cache local hors-ligne</text>
+
+  <line class="ar" x1="350" y1="190" x2="350" y2="220" marker-end="url(#a)"/>
+  <line class="ar" x1="350" y1="325" x2="350" y2="355" marker-end="url(#a)"/>
+  <line class="ar" x1="350" y1="460" x2="350" y2="490" marker-end="url(#a)"/>
+
+  <!-- Firebase -->
+  <rect x="790" y="30" width="380" height="580" rx="16" fill="#FFF8EE" stroke="#C26A00" stroke-width="2"/>
+  <text x="980" y="62" text-anchor="middle" font-size="20" font-weight="700" fill="#A45700">Google Firebase (BaaS)</text>
+
+  <rect class="fb" x="815" y="85" width="330" height="105" rx="10"/>
+  <text class="ft" x="835" y="112">Firebase Authentication</text>
+  <text class="s" x="835" y="137">Fournisseur e-mail / mot de passe</text>
+  <text class="s" x="835" y="159">Inscription, connexion, e-mail de</text>
+  <text class="s" x="835" y="181">réinitialisation du mot de passe</text>
+
+  <rect class="fb" x="815" y="210" width="330" height="175" rx="10"/>
+  <text class="ft" x="835" y="237">Cloud Firestore</text>
+  <text class="s" x="835" y="262">Base NoSQL orientée documents</text>
+  <text class="s" x="835" y="284">users/{uid} + 4 sous-collections</text>
+  <text class="s" x="835" y="306">Transactions atomiques :</text>
+  <text class="s" x="850" y="328">• vente (stock vérifié puis diminué)</text>
+  <text class="s" x="850" y="350">• approvisionnement / annulation</text>
+  <text class="s" x="835" y="372">Écoute temps réel (snapshots)</text>
+
+  <rect class="fb" x="815" y="405" width="330" height="95" rx="10"/>
+  <text class="ft" x="835" y="432">Security Rules</text>
+  <text class="s" x="835" y="457">request.auth.uid == userId</text>
+  <text class="s" x="835" y="479">→ chaque vendeur isolé des autres</text>
+
+  <rect class="fb" x="815" y="520" width="330" height="65" rx="10"/>
+  <text class="ft" x="835" y="547">Console Firebase</text>
+  <text class="s" x="835" y="570">Projet stocknomade-74e75 · région eur3</text>
+
+  <line class="ar" x1="640" y1="537" x2="790" y2="537" marker-end="url(#a)" marker-start="url(#a)"/>
+  <text x="715" y="525" text-anchor="middle" font-size="14" font-weight="700" fill="#1F3864">HTTPS / gRPC</text>
+  <text x="715" y="560" text-anchor="middle" font-size="13" fill="#1F3864">jeton d'auth (ID token)</text>
+</svg>

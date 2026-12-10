@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1F3864"/>
+    </marker>
+  </defs>
+  <style>
+    .n{fill:#DCE6F2;stroke:#1F3864;stroke-width:1.6}
+    .p{fill:#FFFFFF;stroke:#1F3864;stroke-width:1.4}
+    .tab{fill:#1F3864}
+    .tt{fill:#fff;font-size:15px;font-weight:700}
+    .x{fill:#13233F;font-size:14px}
+    .ar{stroke:#1F3864;stroke-width:1.6;fill:none}
+  </style>
+  <rect width="1240" height="560" fill="#fff"/>
+
+  <!-- Authentification -->
+  <rect class="n" x="30" y="30" width="170" height="50" rx="10"/><text class="x" x="115" y="60" text-anchor="middle">Chargement (AuthGate)</text>
+  <rect class="n" x="280" y="30" width="170" height="50" rx="10"/><text class="x" x="365" y="60" text-anchor="middle">Connexion</text>
+  <rect class="n" x="530" y="30" width="170" height="50" rx="10"/><text class="x" x="615" y="60" text-anchor="middle">Inscription</text>
+  <rect class="n" x="780" y="30" width="200" height="50" rx="10"/><text class="x" x="880" y="60" text-anchor="middle">Mot de passe oublié</text>
+  <line class="ar" x1="200" y1="55" x2="280" y2="55" marker-end="url(#a)"/>
+  <line class="ar" x1="450" y1="55" x2="530" y2="55" marker-end="url(#a)" marker-start="url(#a)"/>
+  <path class="ar" d="M365 30 V14 H880 V30" marker-end="url(#a)"/>
+  <text x="1000" y="52" font-size="13" font-style="italic" fill="#5B6B82">non authentifié</text>
+
+  <!-- Coquille principale -->
+  <path class="ar" d="M365 80 V120" marker-end="url(#a)"/>
+  <path class="ar" d="M115 80 V100 H330 V120" marker-end="url(#a)"/>
+  <text x="125" y="96" font-size="12" font-style="italic" fill="#5B6B82">session active</text>
+  <rect x="30" y="120" width="1180" height="56" rx="12" fill="#F5F8FC" stroke="#1F3864" stroke-width="2"/>
+  <text x="620" y="154" text-anchor="middle" font-size="17" font-weight="700" fill="#1F3864">HomeShell — barre de navigation inférieure (5 onglets)</text>
+
+  <g>
+    <rect class="tab" x="30" y="210" width="220" height="44" rx="8"/><text class="tt" x="140" y="238" text-anchor="middle">Accueil (tableau de bord)</text>
+    <rect class="tab" x="270" y="210" width="220" height="44" rx="8"/><text class="tt" x="380" y="238" text-anchor="middle">Produits</text>
+    <rect class="tab" x="510" y="210" width="220" height="44" rx="8"/><text class="tt" x="620" y="238" text-anchor="middle">Vendre (caisse)</text>
+    <rect class="tab" x="750" y="210" width="220" height="44" rx="8"/><text class="tt" x="860" y="238" text-anchor="middle">Ventes (historique)</text>
+    <rect class="tab" x="990" y="210" width="220" height="44" rx="8"/><text class="tt" x="1100" y="238" text-anchor="middle">Plus</text>
+  </g>
+  <g class="ar">
+    <line x1="140" y1="176" x2="140" y2="210"/><line x1="380" y1="176" x2="380" y2="210"/>
+    <line x1="620" y1="176" x2="620" y2="210"/><line x1="860" y1="176" x2="860" y2="210"/>
+    <line x1="1100" y1="176" x2="1100" y2="210"/>
+  </g>
+
+  <!-- Accueil -->
+  <rect class="p" x="45" y="290" width="190" height="44" rx="8"/><text class="x" x="140" y="317" text-anchor="middle">Alertes de stock</text>
+  <line class="ar" x1="140" y1="254" x2="140" y2="290" marker-end="url(#a)"/>
+  <text x="45" y="360" font-size="12" font-style="italic" fill="#5B6B82">+ raccourcis vers les onglets</text>
+  <text x="45" y="376" font-size="12" font-style="italic" fill="#5B6B82">Vendre, Ventes et Produits</text>
+
+  <!-- Produits -->
+  <rect class="p" x="285" y="290" width="190" height="44" rx="8"/><text class="x" x="380" y="317" text-anchor="middle">Fiche produit</text>
+  <rect class="p" x="285" y="370" width="190" height="44" rx="8"/><text class="x" x="380" y="397" text-anchor="middle">Ajout / modification</text>
+  <rect class="p" x="285" y="450" width="190" height="44" rx="8"/><text class="x" x="380" y="470" text-anchor="middle">Mouvement de stock</text>
+  <text x="380" y="486" text-anchor="middle" font-size="11.5" fill="#5B6B82">(feuille du bas)</text>
+  <line class="ar" x1="380" y1="254" x2="380" y2="290" marker-end="url(#a)"/>
+  <line class="ar" x1="380" y1="334" x2="380" y2="370" marker-end="url(#a)"/>
+  <path class="ar" d="M285 312 H265 V472 H285" marker-end="url(#a)"/>
+  <path class="ar" d="M270 232 H262 V392 H285" marker-end="url(#a)"/>
+  <text x="200" y="420" font-size="11.5" font-style="italic" fill="#5B6B82">bouton « + »</text>
+
+  <!-- Vendre -->
+  <rect class="p" x="525" y="290" width="190" height="44" rx="8"/><text class="x" x="620" y="317" text-anchor="middle">Panier (bas de l'écran)</text>
+  <rect class="p" x="525" y="370" width="190" height="44" rx="8"/><text class="x" x="620" y="397" text-anchor="middle">Ticket de confirmation</text>
+  <line class="ar" x1="620" y1="254" x2="620" y2="290" marker-end="url(#a)"/>
+  <line class="ar" x1="620" y1="334" x2="620" y2="370" marker-end="url(#a)"/>
+
+  <!-- Ventes -->
+  <rect class="p" x="765" y="290" width="190" height="44" rx="8"/><text class="x" x="860" y="317" text-anchor="middle">Détail d'une vente</text>
+  <rect class="p" x="765" y="370" width="190" height="44" rx="8"/><text class="x" x="860" y="397" text-anchor="middle">Annulation (confirmation)</text>
+  <line class="ar" x1="860" y1="254" x2="860" y2="290" marker-end="url(#a)"/>
+  <line class="ar" x1="860" y1="334" x2="860" y2="370" marker-end="url(#a)"/>
+
+  <!-- Plus -->
+  <rect class="p" x="1005" y="290" width="190" height="44" rx="8"/><text class="x" x="1100" y="317" text-anchor="middle">Mon profil</text>
+  <rect class="p" x="1005" y="350" width="190" height="44" rx="8"/><text class="x" x="1100" y="377" text-anchor="middle">Catégories</text>
+  <rect class="p" x="1005" y="410" width="190" height="44" rx="8"/><text class="x" x="1100" y="437" text-anchor="middle">Mouvements de stock</text>
+  <rect class="p" x="1005" y="470" width="190" height="44" rx="8"/><text class="x" x="1100" y="497" text-anchor="middle">Alertes de stock</text>
+  <path class="ar" d="M990 232 H982 V492"/>
+  <g class="ar">
+    <line x1="982" y1="312" x2="1005" y2="312" marker-end="url(#a)"/>
+    <line x1="982" y1="372" x2="1005" y2="372" marker-end="url(#a)"/>
+    <line x1="982" y1="432" x2="1005" y2="432" marker-end="url(#a)"/>
+    <line x1="982" y1="492" x2="1005" y2="492" marker-end="url(#a)"/>
+  </g>
+  <text x="1210" y="540" text-anchor="end" font-size="12" font-style="italic" fill="#5B6B82">+ mode sombre, données démo, déconnexion</text>
+</svg>
